@@ -1,0 +1,7 @@
+To RUN the project:
+First make the jar file
+go to root of project and run ./mvnw package
+
+Two ways to start
+1. go to target and run java -jar "name of jar"
+2. go to root and run ./mvnw spring-boot:run
