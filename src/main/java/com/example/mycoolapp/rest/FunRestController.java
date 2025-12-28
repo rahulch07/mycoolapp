@@ -8,6 +8,11 @@ public class FunRestController {
     // expose "/" return "Hello World"
     @GetMapping("/")
     public String sayHello(){
-        return "Hello World!";
+        return "Hello World New!";
+    }
+
+    @GetMapping("/post")
+    public String showPosts(){
+        return "New Post";
     }
 }
